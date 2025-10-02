@@ -1,0 +1,5 @@
+{
+  "name": "Coachproai Edu.",
+  "description": "An educational app with a Gemini-like interface that connects to custom GPTs. Users can select a specialized educational assistant (like a Course Generator or a History Tutor), specify a grade level, and submit prompts to receive tailored educational content.",
+  "requestFramePermissions": []
+}
